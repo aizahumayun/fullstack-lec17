@@ -63,7 +63,7 @@ function App() {
 ];
 
   return (
-    <> <PlayList data={list1} currentPlayed={list1[2].id} name={"PlayList1"}/><hr />
+    <> <PlayList data={list1} currentPlayed={list1[2].id} name={"PlayList1"}/> <hr />
      <PlayList data={list2} currentPlayed={list2[1].id} name={"Playlist2"}/>
     </>
   );
